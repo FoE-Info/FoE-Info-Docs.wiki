@@ -1,7 +1,7 @@
 The recommended way to install FoE-Info is via the Webstore:
 
 1. visit the [Webstore](https://chrome.google.com/webstore/detail/foe-info/clifeblhbipgjjlngahknaagkkikfhmo?hl=en&authuser=3)
-2. click on "Add to Chrome"
+2. click on "Add to Chrome"  ![](https://github.com/FoE-Info/FoE-Info.github.io/blob/master/images/add-to-chrome.jpg)
 
 If you need to install manually
 
