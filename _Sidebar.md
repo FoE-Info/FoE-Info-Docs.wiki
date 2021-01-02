@@ -1,1 +1,9 @@
-jkljlkj
+FoE-Info wiki!
+
+https://github.com/FoE-Info/FoE-Info.github.io/wiki/FoE-Info-Basics[FoE Info Basics]
+
+https://github.com/FoE-Info/FoE-Info.github.io/wiki/How-to-change-options[How to change options]
+
+https://github.com/FoE-Info/FoE-Info.github.io/wiki/How-to-Install-FoE-Info[How to Install FoE-Info]
+
+https://github.com/FoE-Info/FoE-Info.github.io/wiki/How-to-start-using-FoE-Info[How to start using FoE-Info]
