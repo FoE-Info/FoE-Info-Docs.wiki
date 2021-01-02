@@ -8,7 +8,7 @@ If you need to install manually
 
 1. download FoE-Info
 2. unZIP the file
-3. visit [chrome://extensions/](chrome://extensions/) in your browser (this works for Chrome, Brave, or Edge)
+3. visit [chrome://extensions](chrome://extensions) in your browser (this works for Chrome, Brave, or Edge)
 4. drag the FoE-Info folder onto the browser. it will say "drop to install"
    you can also click on "load unpacked" and browse for the folder
 5. follow the [instructions](https://github.com/FoE-Info/FoE-Info.github.io/wiki/How-to-start-using-FoE-Info) on using FoE-Info
