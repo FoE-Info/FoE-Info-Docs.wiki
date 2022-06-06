@@ -2,30 +2,30 @@
 <img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem0.png" width="200" />
 Level 0 
 
-![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem1.png)
+<img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem1.png" width="200" />![]
+Level 1-3
 
-Level 1
+<img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem2.png" width="200" />
 
-![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem2.png)
+Level 4-6
 
-Level 4
+<img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem3.png" width="200" />
 
-![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem3.png)
+Level 7-10
 
-Level 7
+<img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem4.png" width="200" />
 
-![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem4.png)
+Level 11-14
 
-Level 11
+<img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem5.png" width="200" />
 
-![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem5.png)
+Level 15-16
 
-Level 15
+<img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem6.png" width="200" />
 
-![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem6.png)
+Level 17-19
 
-Level 17
-
+<img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem7.png" width="200" />
 ![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem7.png)
 
 Level 20
