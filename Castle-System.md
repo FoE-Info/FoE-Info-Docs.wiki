@@ -1,6 +1,5 @@
 
-![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem0.png)
-
+<img src="https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem0.png" width="200" />
 Level 0 
 
 ![](https://foezz.innogamescdn.com/assets/city/buildings/V_SS_AllAge_CastleSystem1.png)
